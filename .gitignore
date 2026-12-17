@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+results/
+solution*
+*solution*.ipynb
+reference.py
+interviewer*/
+private/
+expected*
+.superpowers/
+.DS_Store

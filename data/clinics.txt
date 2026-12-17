@@ -1,0 +1,6 @@
+clinic_id|clinic_name|city
+001|Centre Médical Rivoli|Paris
+002|Clinique Bellecour|Lyon
+003|Centre de l’Érable|Nantes
+004|Cabinet Azur|Nice
+ 002 | Clinique Bellecour | Lyon 
