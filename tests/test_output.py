@@ -2,7 +2,7 @@
 import json
 import pandas as pd
 import pytest
-from pandas.api.types import is_integer_dtype, is_bool_dtype
+from pandas.api.types import is_integer_dtype, is_bool_dtype, is_datetime64_any_dtype
 from config import FINAL_COLUMNS, SUMMARY_KEYS
 
 
@@ -32,7 +32,7 @@ def test_identifiers_and_order(result):
 
 def test_types_and_allowed_values(result):
     for column in ['starts_at_utc','updated_at_utc']:
-        assert isinstance(result[column].dtype,pd.DatetimeTZDtype),column
+        assert is_datetime64_any_dtype(result[column].dtype),column
         assert str(result[column].dt.tz)=='UTC',column
     assert is_integer_dtype(result.duration_minutes.dtype)
     assert not is_bool_dtype(result.duration_minutes.dtype)
